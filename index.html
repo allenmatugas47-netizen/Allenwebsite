@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Website</title>
+
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background:#1e1e2f;
+      color:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+    }
+
+    .box{
+      background:#2b2b40;
+      padding:20px;
+      border-radius:15px;
+      width:300px;
+      text-align:center;
+    }
+
+    input{
+      width:90%;
+      padding:10px;
+      margin:10px 0;
+      border:none;
+      border-radius:8px;
+    }
+
+    button{
+      padding:10px 20px;
+      border:none;
+      border-radius:8px;
+      background:#00c853;
+      color:white;
+      cursor:pointer;
+    }
+
+    #result{
+      margin-top:15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Welcome!</h2>
+
+  <input type="text" id="name" placeholder="Enter your name">
+
+  <br>
+
+  <button onclick="showMessage()">Submit</button>
+
+  <p id="result"></p>
+</div>
+
+<script>
+function showMessage(){
+    let name = document.getElementById("name").value;
+
+    if(name==""){
+        document.getElementById("result").innerHTML="Please enter your name!";
+    }else{
+        document.getElementById("result").innerHTML="Hello, "+name+"! Welcome to my website.";
+    }
+}
+</script>
+
+</body>
+</html>
